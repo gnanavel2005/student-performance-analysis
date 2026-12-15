@@ -1,0 +1,24 @@
+STUDENT PERFORMANCE SUMMARY
+============================================================
+Records loaded: 120 rows x 10 columns; students analysed: 120
+Blank cells found: 41 in 7 columns; all filled with the column median ({'Math': 7, 'Science': 7, 'English': 7, 'Computer': 7, 'Social': 7, 'Attendance_Pct': 3, 'Study_Hours': 3})
+
+Class average: 64.3   Median: 65.4   Std dev: 9.9
+Pass rate (>= 40 in every subject): 89.2%  (107 of 120)
+Topper: Harini D (S1009), average 88.0, grade A
+
+Subject averages: Math 58.3, Science 63.6, English 66.0, Computer 69.1, Social 64.4
+Strongest subject: Computer (69.1);  weakest subject: Math (58.3)
+Best section: D (67.0);  lowest section: B (62.9)
+Grade counts: A+ 0, A 7, B 30, C 42, D 29, E 11, F 1
+
+Study hours vs average: r = 0.28;  attendance vs average: r = 0.17
+At-risk students (average < 50 or attendance < 75%): 16 (13.3%)
+
+Top 5 students:
+ Rank Student_ID      Name Section  Average Grade
+    1      S1009  Harini D       C     88.0     A
+    2      S1070   Divya R       D     84.0     A
+    3      S1091 Vignesh P       B     83.2     A
+    4      S1035   Aarav R       D     83.0     A
+    5      S1013   Aarav D       D     81.8     A
